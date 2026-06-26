@@ -1,0 +1,15 @@
+[package]
+name = "pomodoro-rs"
+version = "1.0.0"
+edition = "2021"
+description = "A terminal-based Pomodoro timer written in Rust"
+license = "MIT"
+
+[[bin]]
+name = "pomodoro-rs"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
